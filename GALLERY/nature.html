@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image gallery</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+    <img src="2956744.png" alt="Logo" class="logo">
+    <span class="brand-name">Memories</span>
+   </div>
+    <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="all.html">All</a>
+    <a href="nature.html">Nature</a>
+    <a href="flower.html">Flowers</a>
+    <a href="travel.html">Travel</a>
+    </nav>
+  </header>
+  <div class="container">
+    <h2 class="gallery-title">🌿Natures🌿</h2>
+
+    <section class="photo-sec">
+      <div class="photo-card">
+       <img src="nature1.jpeg" alt="Nature Photo">
+      </div>
+
+       <div class="photo-card">
+       <img src="nature2.jpg" alt="Nature Photo">
+      </div>
+
+       <div class="photo-card">
+       <img src="nature3.jpg" alt="Nature Photo">
+      </div>
+
+       <div class="photo-card">
+       <img src="nature4.jpg" alt="Nature Photo">
+      </div>
+
+       <div class="photo-card">
+       <img src="nature5.jpg" alt="Nature Photo">
+      </div>
+
+       <div class="photo-card">
+       <img src="nature.jpg" alt="Nature Photo">
+      </div>
+    </section>
+  </div>
+  <!-- Lightbox Modal অংশ (নতুন যুক্ত করা হয়েছে) -->
+  <div id="lightbox" class="lightbox">
+    <span class="close-btn">&times;</span>
+    <button class="prev-btn">&#10094;</button>
+    <img class="lightbox-content" id="lightbox-img" src="" alt="Expanded View">
+    <button class="next-btn">&#10095;</button>
+  </div>
+
+  <script src="script.js"></script>
+
+ <footer class="footer-bar">
+    <p>@2026 mmemories | created by Trisha Saha | every moments has a memory</p>
+  </footer>
+  </body>
+</html>

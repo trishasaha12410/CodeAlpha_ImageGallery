@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery</title>
+  <style>
+    /* Universal Reset (* hobe, - noy) */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Body with Full-Screen Background */
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column; 
+      align-items: center;
+      position: relative;
+      background: #fafffc;
+    }
+
+    /* Navbar Styling */
+  
+    /* Navbar Styling */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%; 
+  justify-content: space-between;
+  align-items: center;
+  background-color: #e6fcd7;
+  padding: 15px 30px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px; 
+  cursor: pointer; 
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: bold;
+  color: #8dd249;
+  letter-spacing: 1px;
+}
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap:25px;
+  align-items: center;
+}
+
+.nav-links a {
+  color: #2f0b44;
+  text-decoration:none;
+  font-size: 16px;
+  font-weight:bold;
+  padding: 8px 16px;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #059600;
+  color: #ffffff;
+}
+    /* Heading & Subtitle */
+     h3 {
+      font-size: 2rem;
+      color: #024f38;
+      margin-top:30px;
+      letter-spacing: 0.5px;
+    }
+
+    /* Responsive Photo Grid */
+    .gallery-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px 0;
+    }
+
+   /* Individual Photo Card */
+.photo-card {
+  position: relative;
+  flex: 1 1 calc(33.333% - 20px);
+  min-width: 300px; 
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: #fff;
+  aspect-ratio: 4/3;
+  cursor: pointer;
+}
+
+/* Photo Image & Smooth Hover Zoom */
+.photo-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.photo-card:hover img {
+  transform: scale(1.08);
+}
+
+.photo-info {
+  position: absolute;
+  inset: 0;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  justify-content: flex-end;
+  color: #f9f8ca;
+  background: linear-gradient(transparent 30%, rgba(0, 0, 0, 0.7));
+  opacity: 0.95;
+  transition: opacity 0.3s ease;
+}
+
+.photo-info h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  margin-bottom: 8px;
+  font-size: 25px;
+  color: #fcfdff;
+}
+
+.photo-info p {
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.photo-info a {
+  color: #126c03;
+  align-self: flex-start;
+  padding: 6px 14px;
+  border-radius: 50px;
+  background: rgb(240, 248, 245);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.photo-info a:hover {
+  color: #059600;
+  transform: translateX(5px);
+}
+ .footer-bar{
+  display: flex;
+  background-color: #055b02;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 20px;
+  box-sizing: border-box;
+  width:100%; margin-top:auto;
+  position: relative;
+}
+.footer-bar p{
+  margin: 0;
+  color: #f7f5e9;
+  text-align: center;
+  font-size: 15px; 
+}
+ /* Mobile Responsive Adjustments */
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px;
+        margin: 25px 0;
+      }
+
+      .container h3 {
+      font-size: 1.5rem;
+      }
+  .navbar {
+    flex-direction: column;
+    padding: 12px 15px;
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header oboshshoi body-r bhetore thakbe -->
+  <header class="navbar">
+    <div class="brand">
+    <img src="2956744.png" alt="Logo" class="logo">
+    <span class="brand-name">Memories</span>
+   </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="all.html">All</a>
+      <a href="nature.html">Nature</a>
+      <a href="flower.html">Flowers</a>
+      <a href="travel.html">Travel</a>
+    </nav>
+  </header>
+
+    <h3>All Collections</h3>
+    <section class="gallery-section">
+      <!-- Photo Item 1 -->
+      <div class="photo-card">
+        <img src="nature.jpg" alt="Nature Photo">
+        <div class="photo-info">
+          <h2>Nature</h2>
+          <p>The Green Nature</p>
+          <a href="nature.html">Open Image -></a>
+        </div>
+      </div>
+
+      <!-- Photo Item 2 -->
+      <div class="photo-card" >
+        <img src="flower.avif" alt="Flower Photo">
+        <div class="photo-info">
+          <h2>Flower</h2>
+          <p>Soft colours in full bloom</p>
+          <a href="flower.html">Open Image -></a>
+        </div>
+      </div>
+
+      <!-- Photo Item 3 -->
+      <div class="photo-card">
+        <img src="travel.avif" alt="Travel Photo">
+        <div class="photo-info">
+          <h2>Travel</h2>
+          <p>New places,fresh memories</p>
+          <a href="travel.html">Open Image -></a>
+        </div>  
+      </div>
+    </section> 
+   <footer class="footer-bar">
+    <p>@2026 mmemories | created by Trisha Saha | every moments has a memory</p>
+  </footer>
+</body>
+
+</html>
